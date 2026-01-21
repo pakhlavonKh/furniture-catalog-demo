@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
-import { ContactFormData } from '../types';
+import { useTranslation } from 'react-i18next';
+import type { ContactFormData } from '../types';
 
 export const Contact: React.FC = () => {
+  const { t } = useTranslation();
   const [formData, setFormData] = useState<ContactFormData>({
     name: '',
     email: '',
@@ -27,14 +29,14 @@ export const Contact: React.FC = () => {
       });
 
       if (response.ok) {
-        alert('Thank you for reaching out! We will contact you soon.');
+        alert(t('contact.sent') || 'Thank you for reaching out! We will contact you soon.');
         setFormData({ name: '', email: '', message: '' });
       } else {
         alert('Failed to send message. Please try again.');
       }
     } catch (error) {
       console.log('Using demo mode:', error);
-      alert('Thank you for reaching out! We will contact you soon.');
+      alert(t('contact.sent') || 'Thank you for reaching out! We will contact you soon.');
       setFormData({ name: '', email: '', message: '' });
     }
   };
@@ -42,12 +44,12 @@ export const Contact: React.FC = () => {
   return (
     <section id="contact" className="contact">
       <div className="container">
-        <h2 className="section-title">Get In Touch</h2>
+        <h2 className="section-title">{t('contact.title')}</h2>
         <form className="contact-form" onSubmit={handleSubmit}>
           <input
             type="text"
             name="name"
-            placeholder="Your Name"
+            placeholder={t('contact.name')}
             value={formData.name}
             onChange={handleChange}
             required
@@ -55,20 +57,20 @@ export const Contact: React.FC = () => {
           <input
             type="email"
             name="email"
-            placeholder="Your Email"
+            placeholder={t('contact.email')}
             value={formData.email}
             onChange={handleChange}
             required
           />
           <textarea
             name="message"
-            placeholder="Message"
+            placeholder={t('contact.message')}
             rows={5}
             value={formData.message}
             onChange={handleChange}
             required
           />
-          <button type="submit" className="cta-btn">Send</button>
+          <button type="submit" className="cta-btn">{t('contact.send')}</button>
         </form>
       </div>
     </section>

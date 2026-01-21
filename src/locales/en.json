@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Refined Elegance",
+    "subtitle": "Curated premium furniture for the discerning taste",
+    "explore": "Explore Collection"
+  },
+  "featured": "Featured Collection",
+  "viewCatalog": "View Full Catalog",
+  "about": {
+    "title": "About LUX",
+    "text": "At LUX, we believe furniture is more than function—it's a statement of sophistication. Each piece is handcrafted with premium materials, designed to elevate your living space."
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Message",
+    "send": "Send"
+  },
+  "footer": {
+    "copyright": "© 2026 LUX Premium Furniture. All rights reserved.",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "contact": "Contact"
+  },
+  "catalog": {
+    "title": "Complete Furniture Catalog",
+    "allProducts": "All Products",
+    "filterByCategory": "Filter by Category",
+    "noResults": "No products found"
+  },
+  "language": "Language"
+}
