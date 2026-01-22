@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import type { Product } from '../types';
 
@@ -8,6 +9,7 @@ interface CatalogProps {
 
 export const Catalog: React.FC<CatalogProps> = ({ products }) => {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
 
   const categories = [
@@ -23,6 +25,10 @@ export const Catalog: React.FC<CatalogProps> = ({ products }) => {
   const filteredProducts = selectedCategory === 'all'
     ? products
     : products.filter(p => p.category === selectedCategory);
+
+  const handleProductClick = (productId: number) => {
+    navigate(`/product/${productId}`);
+  };
 
   return (
     <div className="catalog-page">
@@ -50,7 +56,11 @@ export const Catalog: React.FC<CatalogProps> = ({ products }) => {
           {filteredProducts.length > 0 ? (
             <div className="products-grid">
               {filteredProducts.map(product => (
-                <div key={product.id} className="product-card">
+                <div 
+                  key={product.id} 
+                  className="product-card"
+                  onClick={() => handleProductClick(product.id)}
+                >
                   <div className="product-image">[Product Image]</div>
                   <div className="product-info">
                     <h3 className="product-name">{product.name}</h3>

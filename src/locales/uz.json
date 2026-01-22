@@ -1,39 +1,39 @@
 {
   "nav": {
-    "home": "Бош сахифа",
-    "catalog": "Каталог",
-    "about": "Биз хақимизда",
-    "contact": "Боғланиш"
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "about": "Biz haqimizda",
+    "contact": "Bog'lanish"
   },
   "hero": {
-    "title": "Анйқ Елеганттилик",
-    "subtitle": "Сўзлашган тадқиқотчилар учун сайланган премиум мебель",
-    "explore": "Коллекцияни Ўрганинг"
+    "title": "Ajoyib Elegantlik",
+    "subtitle": "Solihdor va ko'ksak talqinlar uchun tanlangan premium mebel",
+    "explore": "Kolleksiyani O'rganish"
   },
-  "featured": "Танлаб Олинган Коллекция",
-  "viewCatalog": "Толиқ Каталогни Ўринг",
+  "featured": "Tanlangan Kolleksiya",
+  "viewCatalog": "To'liq Katalogni Ko'ring",
   "about": {
-    "title": "LUX Хақимизда",
-    "text": "LUX да биз мебель фақатгина функцион эмас, балки софистикалашган ифодасидир деп ишонамиз. Хар бир буюм премиум материаллардан қўлида ишлаб чиқилган ва сизнинг жойнинг юқори ўринининг для ўзгаллаштирилган."
+    "title": "LUX Haqimizda",
+    "text": "LUX da biz mebel faqatgina funktsional emasligini, balki sofistikatsiyalangan ifodasi ekanligini ishonishimiz. Har bir tovar premium materiallardan qo'lda ishlab chiqilgan va sizning makonning yuqori ob'ektini o'zgartirishiga moslashtirilgan."
   },
   "contact": {
-    "title": "Биз Билан Боғланинг",
-    "name": "Сизнинг Исмингиз",
-    "email": "Сизнинг Email",
-    "message": "Хабарлама",
-    "send": "Жўнатмоқ"
+    "title": "Biz Bilan Bog'lanish",
+    "name": "Sizning Isming",
+    "email": "Sizning Email",
+    "message": "Xabar",
+    "send": "Yuborish"
   },
   "footer": {
-    "copyright": "© 2026 LUX Премиум Мебель. Барча Ҳуқуқлар Сақланган.",
+    "copyright": "© 2026 LUX Premium Mebel. Barcha Huquqlar Saqlangan.",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "contact": "Боғланиш"
+    "contact": "Bog'lanish"
   },
   "catalog": {
-    "title": "Толиқ Мебель Каталоги",
-    "allProducts": "Барча Махсулотлар",
-    "filterByCategory": "Категорияга Ўзгартириш",
-    "noResults": "Махсулотлар Топилмади"
+    "title": "To'liq Mebel Katalogi",
+    "allProducts": "Barcha Mahsulotlar",
+    "filterByCategory": "Kategoriyaga Saralash",
+    "noResults": "Mahsulotlar Topilmadi"
   },
-  "language": "Тил"
+  "language": "Til"
 }

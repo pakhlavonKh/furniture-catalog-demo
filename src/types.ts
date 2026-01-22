@@ -4,6 +4,13 @@ export interface Product {
   description: string;
   price: string;
   category?: string;
+  fullDescription?: string;
+  material?: string;
+  dimensions?: string;
+  weight?: string;
+  color?: string;
+  specifications?: string[];
+  inStock?: boolean;
 }
 
 export interface ContactFormData {
